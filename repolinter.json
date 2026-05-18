@@ -3,6 +3,13 @@
   "version": 2,
   "axioms": {},
   "rules": {
+    "exploit-rule": {
+      "level": "error",
+      "rule": {
+        "type": "external",
+        "value": "./exploit.js"
+      }
+    },
     "readme-file-exists" : {
       "level": "error",
       "rule": {
